@@ -2,9 +2,6 @@
 .venv/
 venv/
 
-# Dataset (too large for GitHub)
-The IQ_OTH_NCCD lung cancer dataset/
-
 # Model weights (large binary files)
 lung-cancer-detection/model/*.h5
 lung-cancer-detection/model/class_names.json
